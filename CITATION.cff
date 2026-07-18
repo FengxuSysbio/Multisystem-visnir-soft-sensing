@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this repository release."
+title: "Multisystem Vis-NIR Soft Sensing for Fermentation Processes"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Feng
+version: 0.1.0
+date-released: 2026-07-18

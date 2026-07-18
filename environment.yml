@@ -1,0 +1,17 @@
+name: multisystem-visnir
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - scipy>=1.10
+  - scikit-learn>=1.3
+  - openpyxl>=3.1
+  - ipython>=8.15
+  - ipykernel>=6.25
+  - jupyterlab>=4.0
+  - nbformat>=5.9
+  - pytorch>=2.1
